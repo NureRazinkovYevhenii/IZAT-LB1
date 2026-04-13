@@ -1,0 +1,20 @@
+ID;Args;Expected
+TC-01;5|3|+;8
+TC-02;-4|-2|-;-2
+TC-03;4|-7|*;-28
+TC-04;4|2|/;2
+TC-05;0|8|/;0
+TC-06;1E308|1E308|+;Infinity
+TC-07;1E-308|1E-308|+;2E-308
+TC-08;5.5|2.2|*;12.1
+TC-09;7|0|/;Error: Division by zero
+TC-10;7|0|%;Error: Unknown operation
+TC-11;5|+;Error: Invalid number of arguments
+TC-12;5|3|+|1;Error: Invalid number of arguments
+TC-13;5|abc|+;Error: Invalid number format
+TC-14;|2|+;Error: Invalid number format
+TC-15;5 5|2|+;Error: Invalid number format
+TC-16;5 |2|+;7
+TC-17;5,5|2|+;57
+TC-18;NaN|2|+;NaN
+TC-19;Infinity|2|+;Infinity
